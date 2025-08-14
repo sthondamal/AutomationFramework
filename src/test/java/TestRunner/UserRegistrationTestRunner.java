@@ -6,8 +6,8 @@ import org.junit.runner.RunWith;
 
 @RunWith(Cucumber.class)
 @CucumberOptions(
-        features = {"src/test/Resources/AppFeature/UserRegistartion.feature"},
-        glue = {"StepDefenition","MyHooks"},
+        features = {"src/test/Resources/AppFeature/UserRegistration.feature"},
+        glue = {"StepDefenition"},
         tags = "",
         plugin = {"pretty",
                     "json:target/MyReports/report.json",
@@ -15,6 +15,6 @@ import org.junit.runner.RunWith;
                     }
 )
 
-public class UserReistration {
+public class UserRegistrationTestRunner {
 
 }
